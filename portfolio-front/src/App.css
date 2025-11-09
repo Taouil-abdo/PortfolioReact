@@ -455,6 +455,20 @@
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
 }
 
+/* Profile Display */
+.profile-display {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.bio-text {
+  color: #555;
+  line-height: 1.6;
+  font-size: 16px;
+  margin: 0;
+}
+
 /* Profile Styles */
 .profile-section h2,
 .projects-section h2,
